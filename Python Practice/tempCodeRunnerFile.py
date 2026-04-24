@@ -1,0 +1,1 @@
+print(f"list after removing duplicates: {result}")
